@@ -54,7 +54,23 @@ footer{text-align:center;padding:25px;background:#183047;color:white}
 <section class="contact" id="contact">
 <h2>Закажите уборку</h2>
 <p>Расскажите, какая уборка вам нужна.</p>
-<a class="btn" href="mailto:dub.mi99@gmail.com">Написать нам</a>
+  
+<form onsubmit="event.preventDefault();const f=this.elements;const subject=encodeURIComponent('Новая заявка CleanPro');const body=encodeURIComponent('Имя: '+f['name'].value+'\nТелефон: '+f['phone'].value+'\nУслуга: '+f['service'].value+'\nКомментарий: '+f['message'].value);window.location.href='mailto:dub.mi99@gmail.com?subject='+subject+'&body='+body;">
+  <p><input name="name" type="text" placeholder="Ваше имя" required></p>
+  <p><input name="phone" type="tel" placeholder="Ваш телефон" required></p>
+  <p>
+    <select name="service" required>
+      <option value="">Выберите услугу</option>
+      <option>Уборка квартиры</option>
+      <option>Уборка офиса</option>
+      <option>Генеральная уборка</option>
+    </select>
+  </p>
+  <p><textarea name="message" placeholder="Комментарий"></textarea></p>
+  <button class="btn" type="submit">Отправить заявку</button>
+</form>
+
+
 <p><small>Демо-сайт. Цены и контакты приведены для примера.</small></p>
 </section>
 <footer>© 2026 CleanPro. Демонстрационный проект.</footer>
