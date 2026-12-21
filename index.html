@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CleanPro — Профессиональная уборка</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;color:#193047;background:#fff}
+header{padding:20px 7%;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:23px;font-weight:bold;color:#087e91}
+.hero{padding:75px 8%;background:linear-gradient(120deg,#e5f8f8,#f5fbff)}
+.hero h1{font-size:42px;max-width:600px;line-height:1.15}
+.hero p{font-size:18px;line-height:1.6;max-width:540px}
+.btn{display:inline-block;background:#087e91;color:white;padding:15px 25px;border-radius:9px;text-decoration:none;margin-top:12px}
+section{padding:55px 8%}
+h2{text-align:center;font-size:30px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{padding:25px;border:1px solid #e0eeee;border-radius:14px;background:#fff}
+.card h3{color:#087e91}
+.price{text-align:center;background:#f1fafa}
+.price strong{font-size:30px;color:#087e91}
+.contact{text-align:center;background:#e5f8f8}
+footer{text-align:center;padding:25px;background:#193047;color:white}
+@media(max-width:650px){
+.hero h1{font-size:33px}
+.cards{grid-template-columns:1fr}
+header{padding:18px 5%}
+section{padding:40px 6%}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">CleanPro</div>
+<div>Уборка с заботой</div>
+</header>
+
+<main>
+<div class="hero">
+<h1>Чистота, которую вы заслуживаете</h1>
+<p>Профессиональная уборка квартир, домов и офисов. Удобный сервис и внимание к деталям.</p>
+<a class="btn" href="#contact">Оставить заявку</a>
+</div>
+
+<section>
+<h2>Наши услуги</h2>
+<div class="cards">
+<div class="card">
+<h3>🏠 Уборка квартир</h3>
+<p>Регулярная уборка и поддержание чистоты вашего дома.</p>
+</div>
+<div class="card">
+<h3>✨ Генеральная уборка</h3>
+<p>Тщательная очистка помещений и труднодоступных мест.</p>
+</div>
+<div class="card">
+<h3>🏢 Уборка офисов</h3>
+<p>Чистое и комфортное рабочее пространство.</p>
+</div>
+</div>
+</section>
+
+<section class="price">
+<h2>Примерные цены</h2>
+<p>Уборка квартиры</p>
+<strong>от 59 €</strong>
+<p>Итоговая стоимость зависит от площади и объёма работ.</p>
+</section>
+
+<section id="contact" class="contact">
+<h2>Закажите уборку</h2>
+<p>Свяжитесь с нами, чтобы обсудить детали и стоимость.</p>
+<a class="btn" href="mailto:example@example.com?subject=Запрос%20на%20уборку">Написать нам</a>
+<p><small>Демонстрационный сайт. Контакты и цены примерные.</small></p>
+</section>
+</main>
+
+<footer>
+© 2026 CleanPro. Демонстрационный проект.
+</footer>
+</body>
+</html>
